@@ -1,5 +1,7 @@
 # Offer bot
 
+[![tests](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml)
+
 Бот отвечает текстом оффера на исходящее сообщение владельца подключённого Telegram Business-аккаунта. В сообщении должны быть ссылка NFT, язык и цена, например `https://t.me/nft/AbCdEf ru 10 rub` или `https://t.me/nft/AbCdEf en 100 stars`. Если язык не указан, используется русский. Поддерживаются `gram`, `stars` и `rub`.
 
 Для уникального подарка из профиля собеседника доступна короткая команда `main 1 7777`: первый NFT за 7777 Stars. `main 2 7777 gram` выбирает второй NFT и цену в Gram. Номера соответствуют порядку уникальных подарков, возвращаемому Telegram Bot API по дате отправки; закреплённый порядок в приложении может отличаться. Если Telegram не знает собеседника для этого бота, он должен сначала открыть бота через `/start`; иначе используйте NFT-ссылку.
