@@ -1,0 +1,77 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.claude/
+.agents/
+skills-lock.json
+
+# Runtime databases, sessions, logs, and generated state
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.session
+*.session-*
+*.log
+*.log.*
+data_paid/
+managed_data/
+logs/
+geo-sleuth-run/
+board.json
+data/master_bot.key
+
+# OS files
+.DS_Store
+Thumbs.db
+# secrets and runtime data: never commit
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+.secrets/
+sessions/
+tdata/
+*.key
+*.pem
+*.keystore
+*.jks
+google-services.json
+*firebase-key*.json
+data-mainnet/
+instances/
+# databases, logs, archives
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+*.zip
+*.apk
+*.aab
+*.pid
+# build and environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
+target/
+build/
+dist/
+.next/
+.mypy_cache/
+.pytest_cache/
