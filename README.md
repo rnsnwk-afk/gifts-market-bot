@@ -1,6 +1,19 @@
-# Offer bot
+<div align="center">
+
+# Gifts Market · Offer Bot
+
+**Маркет подарков Telegram с конструктором управляемых ботов**
 
 [![tests](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
+![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Бот отвечает текстом оффера на исходящее сообщение владельца подключённого Telegram Business-аккаунта. В сообщении должны быть ссылка NFT, язык и цена, например `https://t.me/nft/AbCdEf ru 10 rub` или `https://t.me/nft/AbCdEf en 100 stars`. Если язык не указан, используется русский. Поддерживаются `gram`, `stars` и `rub`.
 
