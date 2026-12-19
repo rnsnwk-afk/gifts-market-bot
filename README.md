@@ -1,19 +1,20 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Gifts Market · Offer Bot — Предложения для NFT">
+  </picture>
+</p>
 
-# Gifts Market · Offer Bot
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-rose.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/gifts-market-bot/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Маркет подарков Telegram с конструктором управляемых ботов**
+<p align="center"><strong>Маркет подарков Telegram с конструктором управляемых ботов</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
-![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · aiogram 3 · aiohttp · SQLite · <a href="LICENSE">View and Reference License</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/gift.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Бот отвечает текстом оффера на исходящее сообщение владельца подключённого Telegram Business-аккаунта. В сообщении должны быть ссылка NFT, язык и цена, например `https://t.me/nft/AbCdEf ru 10 rub` или `https://t.me/nft/AbCdEf en 100 stars`. Если язык не указан, используется русский. Поддерживаются `gram`, `stars` и `rub`.
 
@@ -36,7 +37,9 @@
 Инструкция с примерами для покупателей находится в [BUYER_MANUAL.md](BUYER_MANUAL.md).
 
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 1. Укажите `BOT_TOKEN` в `.env`.
 2. Выполните `pip install -r requirements.txt`.
@@ -63,4 +66,8 @@
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-rose.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/gifts-market-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
