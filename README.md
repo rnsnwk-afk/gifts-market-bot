@@ -18,7 +18,7 @@
   <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram 3">
   <img src="https://img.shields.io/badge/aiohttp-2C5BB4?logo=aiohttp&logoColor=white" alt="aiohttp">
   <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-view_only-lightgrey" alt="View and Reference License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-View_and_Reference-lightgrey" alt="View and Reference License"></a>
 </p>
 
 ## <a><img src="docs/readme/gift.svg" width="35" alt="" align="absmiddle"></a>О проекте
